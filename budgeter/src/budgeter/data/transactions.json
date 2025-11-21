@@ -1,0 +1,8 @@
+[
+    {"merchant": "Starbucks", "amount": 6.45},
+    {"merchant": "Uber", "amount": 18.20},
+    {"merchant": "Walmart", "amount": 54.10},
+    {"merchant": "Lyft", "amount": 5.10},
+    {"merchant": "McDonalds", "amount": 20.00},
+    {"merchant": "Apple", "amount": 504.10}
+]

@@ -1,0 +1,24 @@
+categorize_transactions_task:
+  description: >
+    Categorize the following transactions in JSON {{transactions}} into budget categories from JSON {{budget}}.
+    Return formatted list report style with fields: merchant, amount, category. Group by budget category
+  agent: transaction_categorizer
+  expected_output: "A JSON list of categorized transactions."
+
+analyze_budget_task:
+  description: >
+    You are given the categorized transactions and the budget:
+    Budget: {{budget}}
+    Calculate the total spending per category and compare with the budget.
+    Return a summary showing categories that are under, at, or over budget.
+  agent: budget_analyzer
+  expected_output: "Based on {{user_prompt}} give the requested information and just that, nothing more."
+
+# advisor_output_task:
+#   description: >
+#     Using the budget analysis JSON, provide short, helpful budgeting recommendations.
+#     Keep it concise and actionable.
+#     Data:
+#     {{ analysis }}
+#   agent: advisor
+#   expected_output: "A short list of recommendations."
